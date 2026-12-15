@@ -1,0 +1,5 @@
+[
+  {"question": "What was the net income this year?", "expected": "470"},
+  {"question": "What was the total revenue?", "expected": "1.2"},
+  {"question": "What is the CEO's favourite colour?", "not_found": true}
+]
